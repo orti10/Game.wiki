@@ -7,13 +7,13 @@ An example of the deatils inside the csv file:
 
 After loading the file the board game is set and ready to play.
 
-GO to "input" and click on "My Player". This is you user on the board!
-Choose your locaion by clicking on the board and you player is set too.
+GO to "input" and click on "My Player". This is your user on the board!
+Choose your locaion by clicking on the board and your player is set too.
 
 Two options to play:
 
-1) Automatically 🎮  - click "input" and choose "AutoGame" and the play will beggin! 
-2) By mouse press 🐭  - click "input" and choose "MouseGame" and the play will beggin BUT you are incharge now! 
+1) Automatically 🎮  - click "input" and choose "AutoGame" and the play will begin! 
+2) By mouse press 🐭  - click "input" and choose "MouseGame" and the play will begin BUT you are incharge now! 
 make sure you choosing the shortest path to your player and watch out ghosts.
 
 
