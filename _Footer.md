@@ -12,7 +12,7 @@ Choose your locaion by clicking on the board and you player is set too.
 
 Two options to play:
 
-1) Automativally 🎮  - click "input" and choose "AutoGame" and the play will beggin! 
+1) Automatically 🎮  - click "input" and choose "AutoGame" and the play will beggin! 
 2) By mouse press 🐭  - click "input" and choose "MouseGame" and the play will beggin BUT you are incharge now! 
 make sure you choosing the shortest path to your player and watch out ghosts.
 
